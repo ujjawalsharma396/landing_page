@@ -1,0 +1,166 @@
+header {
+    margin-bottom: 45px;
+    padding-left: 5vw;
+    padding-right: 5vw;
+}
+
+* {
+    color: black;
+    font-family: poppins;
+}
+
+.m {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 0px 40px;
+}
+
+ul {
+    display: flex;
+    gap: 25px;
+    list-style-type: none;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: medium;
+}
+
+.im {
+    height: 22px;
+}
+
+.ju {
+    display: flex;
+}
+
+.gs {
+    height: 21px;
+}
+
+.navclass {
+    font-size: larger;
+
+}
+
+.di {
+    border: 3px solid;
+    font-weight: 700;
+    padding: 5px 10px
+}
+
+ul {
+    align-items: center;
+}
+
+.first {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    font-family: sans-serif;
+    /* gap:10px; */
+}
+
+.first span {
+    font-size: 42px;
+    padding: 30px 25px;
+}
+
+.secd {
+    width: 64vw;
+    font-size: 23px;
+    text-align: center;
+}
+
+.bt button {
+    background-color: rgb(0, 181, 209);
+    border: none;
+    border-radius: 6px;
+    padding: 13px;
+    margin: 30px;
+    color: white;
+    font-weight: 600;
+}
+
+.small {
+    font-size: 12px;
+}
+
+.second {
+    max-width: 65vw;
+    /* display: flex;
+    flex-direction: column;*/
+    /* align-items: center;  */
+    margin: auto;
+}
+
+.btn {
+    background-color: #5cb85c ;
+    padding: 14px 16px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    margin:12px 0px ;
+}
+.btn a{
+    text-decoration: none;
+    color: white;
+}
+.item-lang{
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: px;
+    gap: 10px;
+}
+.item-lang div{
+    font-size: 10px;
+    font-weight: 300;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.item{
+    padding: 23px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+#sml{
+    font-size: 6px;
+   
+}
+#sml2{
+     font-size: 6px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 20px;
+}
+.download :nth-child(2){
+font-size: 23px;
+}
+.download >img{
+    height: 60px;
+    padding: 10px;
+}
+.download{
+    font-family: sans-serif;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    gap: 10px;
+}
+@media screen and (max-width: 1130px){
+    .grid{
+    grid-template-columns: 1fr  ;
+}
+}
